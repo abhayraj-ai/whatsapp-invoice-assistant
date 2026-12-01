@@ -1,5 +1,7 @@
 # WhatsApp Invoice Assistant
 
+[![CI](https://github.com/abhayraj-ai/whatsapp-invoice-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/whatsapp-invoice-assistant/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-PolyForm_Noncommercial-orange.svg)](LICENSE) [![Live demo](https://img.shields.io/badge/demo-live-2ea44f.svg)](https://whatsapp-invoice-assistant.vercel.app)
+
 AI receipt and invoice workspace for WhatsApp-first operators. Users can send receipt images or PDFs to a Twilio WhatsApp number, sign in to the website with the same verified phone number, review extracted records, generate outgoing invoices, and ask finance questions over the stored data.
 
 The production path runs on Vercel with Flask, Clerk, Twilio, Supabase Postgres, Supabase Storage, pgvector, and OpenAI.
@@ -339,3 +341,11 @@ This repository is licensed under the [PolyForm Noncommercial License 1.0.0](LIC
 Commercial use in any form is not permitted without a separate written commercial license from the copyright holder. This includes paid products, hosted services, client work, revenue-generating demos, resale, sublicensing, and use to support commercial operations.
 
 AGPL was not used because AGPL permits commercial use; it only adds copyleft and network source-sharing obligations.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the pull request workflow, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community guidelines.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).

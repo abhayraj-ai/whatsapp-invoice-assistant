@@ -165,3 +165,8 @@ docker-compose.override.yml
 !uploads/.gitkeep
 .vercel
 .env*.local
+
+# Added by repository standards
+*.pyc
+node_modules/
+.venv/
